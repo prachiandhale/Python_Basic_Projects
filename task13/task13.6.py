@@ -16,3 +16,18 @@ multiplication = v1 * v2
 # Dot product
 dot_product = np.dot(v1, v2)
 
+# Print results
+print("Vector 1:", v1)
+print("Vector 2:", v2)
+
+print("\nAddition:")
+print(addition)
+
+print("\nSubtraction:")
+print(subtraction)
+
+print("\nElement-wise Multiplication:")
+print(multiplication)
+
+print("\nDot Product:")
+print(dot_product)
