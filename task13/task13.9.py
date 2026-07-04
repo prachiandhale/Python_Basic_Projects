@@ -14,3 +14,7 @@ print(matrix)
 print("\nSum:", np.sum(matrix))
 print("Mean:", np.mean(matrix))
 print("Standard Deviation:", np.std(matrix))
+
+# Find the maximum value in each row
+print("\nMaximum Value in Each Row:")
+print(np.max(matrix, axis=1))
