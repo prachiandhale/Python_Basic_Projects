@@ -8,3 +8,13 @@ array2 = np.arange(10, 51, 2)
 
 # c) Numbers from 5 to 100 with step of 5
 array3 = np.arange(5, 101, 5)
+
+# Print arrays
+print("a) Numbers from 0 to 20:")
+print(array1)
+
+print("\nb) Even numbers from 10 to 50:")
+print(array2)
+
+print("\nc) Numbers from 5 to 100 (step 5):")
+print(array3)
