@@ -24,5 +24,31 @@ try:
         print("Minimum Value      :", np.min(arr))
         print("Maximum Value      :", np.max(arr))
         
+         # Reshape into a 2D array if possible
+        print("\n----- Reshaped Matrix -----")
+
+        if n % 2 == 0:
+            matrix = arr.reshape(2, n // 2)
+            print(matrix)
+
+            print("\nRow-wise Sum:")
+            print(np.sum(matrix, axis=1))
+
+        elif n % 3 == 0:
+            matrix = arr.reshape(3, n // 3)
+            print(matrix)
+
+            print("\nRow-wise Sum:")
+            print(np.sum(matrix, axis=1))
+
+        elif n % 4 == 0:
+            matrix = arr.reshape(4, n // 4)
+            print(matrix)
+
+            print("\nRow-wise Sum:")
+            print(np.sum(matrix, axis=1))
+
+        else:
+            print("Array cannot be reshaped into a suitable 2D matrix.")
 except:
     pass
