@@ -13,3 +13,6 @@ subtraction = v1 - v2
 # Element-wise multiplication
 multiplication = v1 * v2
 
+# Dot product
+dot_product = np.dot(v1, v2)
+
