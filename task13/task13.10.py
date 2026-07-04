@@ -16,5 +16,13 @@ try:
         print("\nGenerated Array:")
         print(arr)
         
+         # Display statistics
+        print("\n----- Statistics -----")
+        print("Mean               :", np.mean(arr))
+        print("Median             :", np.median(arr))
+        print("Standard Deviation :", np.std(arr))
+        print("Minimum Value      :", np.min(arr))
+        print("Maximum Value      :", np.max(arr))
+        
 except:
     pass
