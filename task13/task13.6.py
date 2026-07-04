@@ -10,3 +10,6 @@ addition = v1 + v2
 # Subtraction
 subtraction = v1 - v2
 
+# Element-wise multiplication
+multiplication = v1 * v2
+
