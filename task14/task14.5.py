@@ -18,3 +18,7 @@ print(arr[0])
 # Extract last column
 print("\nLast Column:")
 print(arr[:, -1])
+
+# Extract center 2x2 submatrix
+print("\nCenter 2x2 Submatrix:")
+print(arr[1:3, 1:3])
