@@ -9,3 +9,8 @@ matrix = array.reshape(4, 5)
 # Print the matrix
 print("4x5 Matrix:")
 print(matrix)
+
+# Print statistics
+print("\nSum:", np.sum(matrix))
+print("Mean:", np.mean(matrix))
+print("Standard Deviation:", np.std(matrix))
