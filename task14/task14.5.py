@@ -14,3 +14,7 @@ print(arr)
 # Extract first row
 print("\nFirst Row:")
 print(arr[0])
+
+# Extract last column
+print("\nLast Column:")
+print(arr[:, -1])
