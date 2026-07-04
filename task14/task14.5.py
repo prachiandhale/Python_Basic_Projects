@@ -22,3 +22,7 @@ print(arr[:, -1])
 # Extract center 2x2 submatrix
 print("\nCenter 2x2 Submatrix:")
 print(arr[1:3, 1:3])
+
+# Extract all even numbers using boolean indexing
+print("\nEven Numbers:")
+print(arr[arr % 2 == 0])
