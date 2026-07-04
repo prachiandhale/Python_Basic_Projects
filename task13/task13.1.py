@@ -15,3 +15,9 @@ print("1D Array:")
 print(array_1d)
 print("Shape:", array_1d.shape)
 print("Data Type:", array_1d.dtype)
+
+# Print 2D array
+print("\n2D Array:")
+print(array_2d)
+print("Shape:", array_2d.shape)
+print("Data Type:", array_2d.dtype)
