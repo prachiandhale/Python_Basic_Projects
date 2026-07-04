@@ -21,3 +21,19 @@ matrix_multiplication = A @ B
 
 # Element-wise Multiplication
 elementwise_multiplication = A * B
+
+# Print results
+print("Matrix A:")
+print(A)
+
+print("\nMatrix B:")
+print(B)
+
+print("\nMatrix Addition (A + B):")
+print(addition)
+
+print("\nMatrix Multiplication (A @ B):")
+print(matrix_multiplication)
+
+print("\nElement-wise Multiplication (A * B):")
+print(elementwise_multiplication)
