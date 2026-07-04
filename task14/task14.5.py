@@ -10,3 +10,7 @@ arr = np.array([
 # Print the original array
 print("Original Array:")
 print(arr)
+
+# Extract first row
+print("\nFirst Row:")
+print(arr[0])
