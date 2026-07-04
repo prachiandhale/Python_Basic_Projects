@@ -5,3 +5,7 @@ array = np.random.randint(1, 51, 20)
 
 # Reshape into a 4x5 matrix
 matrix = array.reshape(4, 5)
+
+# Print the matrix
+print("4x5 Matrix:")
+print(matrix)
