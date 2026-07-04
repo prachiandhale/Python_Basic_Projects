@@ -18,3 +18,6 @@ addition = A + B
 
 # Matrix Multiplication
 matrix_multiplication = A @ B
+
+# Element-wise Multiplication
+elementwise_multiplication = A * B
