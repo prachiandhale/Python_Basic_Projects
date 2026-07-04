@@ -17,3 +17,7 @@ print("Standard Deviation:", np.std(matrix))
 # Sum of each row
 print("\nSum of Each Row:")
 print(np.sum(matrix, axis=1))
+
+# Sum of each column
+print("\nSum of Each Column:")
+print(np.sum(matrix, axis=0))
