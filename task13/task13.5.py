@@ -5,3 +5,6 @@ array_rand = np.random.rand(10)
 
 # b) 3x3 matrix of random numbers from standard normal distribution
 array_randn = np.random.randn(3, 3)
+
+# c) 4x5 array of random integers between 10 and 50
+array_randint = np.random.randint(10, 51, (4, 5))
