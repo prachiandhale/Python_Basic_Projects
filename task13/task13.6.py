@@ -7,3 +7,6 @@ v2 = np.array([1, 3, 5, 7])
 # Addition
 addition = v1 + v2
 
+# Subtraction
+subtraction = v1 - v2
+
