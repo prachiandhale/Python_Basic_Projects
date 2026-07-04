@@ -50,5 +50,12 @@ try:
 
         else:
             print("Array cannot be reshaped into a suitable 2D matrix.")
-except:
-    pass
+
+except ValueError:
+    print("Invalid input! Please enter a valid integer.")
+
+except Exception as e:
+    print("An error occurred:", e)
+
+finally:
+    print("\nProgram Finished.")
