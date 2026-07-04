@@ -15,3 +15,6 @@ B = np.array([
 
 # Matrix Addition
 addition = A + B
+
+# Matrix Multiplication
+matrix_multiplication = A @ B
