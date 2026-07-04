@@ -13,3 +13,7 @@ print("Maximum Value:", np.max(matrix))
 print("Sum of All Elements:", np.sum(matrix))
 print("Mean:", np.mean(matrix))
 print("Standard Deviation:", np.std(matrix))
+
+# Sum of each row
+print("\nSum of Each Row:")
+print(np.sum(matrix, axis=1))
