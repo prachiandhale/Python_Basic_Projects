@@ -13,3 +13,9 @@ array_4x6 = arr.reshape(4, 6)
 print("\n4x6 Array:")
 print(array_4x6)
 print("Shape:", array_4x6.shape)
+
+# Reshape into 3x8
+array_3x8 = arr.reshape(3, 8)
+print("\n3x8 Array:")
+print(array_3x8)
+print("Shape:", array_3x8.shape)
