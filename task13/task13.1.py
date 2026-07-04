@@ -9,3 +9,9 @@ array_2d = np.array([
     [4, 5, 6],
     [7, 8, 9]
 ])
+
+# Print 1D array
+print("1D Array:")
+print(array_1d)
+print("Shape:", array_1d.shape)
+print("Data Type:", array_1d.dtype)
