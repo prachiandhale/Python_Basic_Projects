@@ -17,3 +17,19 @@ print(a)
 
 print("\nArray b:")
 print(b)
+
+# Print results
+print("\nAddition:")
+print(addition)
+
+print("\nSubtraction:")
+print(subtraction)
+
+print("\nMultiplication:")
+print(multiplication)
+
+print("\nDivision:")
+print(division)
+
+print("\nElement-wise Power (a ** b):")
+print(power)
