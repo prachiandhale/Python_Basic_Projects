@@ -17,3 +17,7 @@ print(arr[arr > 50])
 
 # Replace all elements less than 30 with 0
 arr[arr < 30] = 0
+
+# Print the modified array
+print("\nModified Array (Elements < 30 Replaced with 0):")
+print(arr)
