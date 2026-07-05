@@ -10,3 +10,10 @@ subtraction = a - b
 multiplication = a * b
 division = a / b
 power = a ** b
+
+# Print arrays
+print("Array a:")
+print(a)
+
+print("\nArray b:")
+print(b)
