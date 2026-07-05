@@ -19,3 +19,6 @@ print("Index of Minimum Value:", np.unravel_index(np.argmin(matrix), matrix.shap
 # Extract the top-left 3x3 submatrix
 print("\nTop-Left 3x3 Submatrix:")
 print(matrix[:3, :3])
+
+# Replace all negative numbers with their absolute value
+matrix[matrix < 0] = np.abs(matrix[matrix < 0])
