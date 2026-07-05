@@ -26,3 +26,6 @@ matrix[matrix < 0] = np.abs(matrix[matrix < 0])
 # Print the modified matrix
 print("\nModified Matrix (Negative Values Replaced with Absolute Values):")
 print(matrix)
+
+# Print the mean of the modified matrix
+print("\nMean of the Modified Matrix:", np.mean(matrix))
