@@ -14,3 +14,6 @@ print(np.diag(arr))
 # Print elements greater than 50
 print("\nElements Greater Than 50:")
 print(arr[arr > 50])
+
+# Replace all elements less than 30 with 0
+arr[arr < 30] = 0
