@@ -1,0 +1,12 @@
+import numpy as np
+
+# Create arrays
+a = np.array([10, 20, 30, 40])
+b = np.array([1, 2, 3, 4])
+
+# Perform arithmetic operations
+addition = a + b
+subtraction = a - b
+multiplication = a * b
+division = a / b
+power = a ** b
