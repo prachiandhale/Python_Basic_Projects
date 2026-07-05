@@ -18,3 +18,10 @@ elementwise = A * B
 
 # Matrix multiplication
 matrix_mul = A @ B
+
+# Print matrices
+print("Matrix A:")
+print(A)
+
+print("\nMatrix B:")
+print(B)
