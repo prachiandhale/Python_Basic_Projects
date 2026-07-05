@@ -22,3 +22,7 @@ print(matrix[:3, :3])
 
 # Replace all negative numbers with their absolute value
 matrix[matrix < 0] = np.abs(matrix[matrix < 0])
+
+# Print the modified matrix
+print("\nModified Matrix (Negative Values Replaced with Absolute Values):")
+print(matrix)
