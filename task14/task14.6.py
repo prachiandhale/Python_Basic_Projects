@@ -10,3 +10,7 @@ print(arr)
 # Print diagonal elements
 print("\nDiagonal Elements:")
 print(np.diag(arr))
+
+# Print elements greater than 50
+print("\nElements Greater Than 50:")
+print(arr[arr > 50])
