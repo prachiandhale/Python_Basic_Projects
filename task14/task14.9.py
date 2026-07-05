@@ -15,3 +15,7 @@ print("Data Type:", matrix.dtype)
 # Find the index of maximum and minimum values
 print("\nIndex of Maximum Value:", np.unravel_index(np.argmax(matrix), matrix.shape))
 print("Index of Minimum Value:", np.unravel_index(np.argmin(matrix), matrix.shape))
+
+# Extract the top-left 3x3 submatrix
+print("\nTop-Left 3x3 Submatrix:")
+print(matrix[:3, :3])
