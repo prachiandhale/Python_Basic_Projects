@@ -25,3 +25,14 @@ print(A)
 
 print("\nMatrix B:")
 print(B)
+
+print("\nElement-wise Multiplication (A * B):")
+print(elementwise)
+
+print("\nMatrix Multiplication (A @ B):")
+print(matrix_mul)
+
+# Difference:
+# 1. '*' multiplies corresponding elements of both matrices.
+# 2. '@' or np.dot() performs actual matrix multiplication
+#    (rows of A × columns of B).
