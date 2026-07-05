@@ -11,3 +11,7 @@ print(matrix)
 print("\nShape:", matrix.shape)
 print("Size:", matrix.size)
 print("Data Type:", matrix.dtype)
+
+# Find the index of maximum and minimum values
+print("\nIndex of Maximum Value:", np.unravel_index(np.argmax(matrix), matrix.shape))
+print("Index of Minimum Value:", np.unravel_index(np.argmin(matrix), matrix.shape))
