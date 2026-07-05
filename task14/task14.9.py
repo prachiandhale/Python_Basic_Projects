@@ -6,3 +6,8 @@ matrix = np.random.randn(6, 6)
 # Print the original matrix
 print("Original 6x6 Matrix:")
 print(matrix)
+
+# Print properties
+print("\nShape:", matrix.shape)
+print("Size:", matrix.size)
+print("Data Type:", matrix.dtype)
