@@ -1,0 +1,8 @@
+import numpy as np
+
+# Generate a 6x6 matrix of random numbers using np.random.randn()
+matrix = np.random.randn(6, 6)
+
+# Print the original matrix
+print("Original 6x6 Matrix:")
+print(matrix)
