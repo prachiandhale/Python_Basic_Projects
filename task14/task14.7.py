@@ -10,6 +10,7 @@ subtraction = a - b
 multiplication = a * b
 division = a / b
 power = a ** b
+modulo = a % b
 
 # Print arrays
 print("Array a:")
@@ -33,3 +34,6 @@ print(division)
 
 print("\nElement-wise Power (a ** b):")
 print(power)
+
+print("\nModulo Operation (a % b):")
+print(modulo)
